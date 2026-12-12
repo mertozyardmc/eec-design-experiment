@@ -90,3 +90,5 @@ The horsepower conversion uses 746 W per hp. The model covers steady-state forwa
 The [design report](EEC_Design_Experiment_Solution.pdf) contains the original problem setup and calculations.
 
 P. C. Sen, *Principles of Electric Machines and Power Electronics*, 3rd ed., Chapter 4, “DC Machines,” Problem 4.47, p. 199.
+Burak Şen-220702022
+Mert Özyardımcı-220702043
